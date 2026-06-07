@@ -1,0 +1,46 @@
+{
+  "name": "llm-file-tool-executor",
+  "version": "0.1.0",
+  "description": "高可靠文件读写工具执行器：锚点定位 + 三级渐进匹配，让 LLM 编辑文件时只输出最小变更",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "lint": "tsc --noEmit",
+    "example": "tsx examples/usage.ts"
+  },
+  "keywords": [
+    "llm",
+    "agent",
+    "file-tools",
+    "edit",
+    "crud",
+    "ai-agent"
+  ],
+  "author": "jiafeimao-gjf",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "@vitest/coverage-v8": "^1.6.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.6.0"
+  }
+}
